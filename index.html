@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Template 1</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css">
+	<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/fontawesome.min.css">
+	<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.4.1/css/bootstrap.css">
+	<link href="https://fonts.googleapis.com/css?family=Poppins:400,500,700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section id="hero" class="hero">
+      <div class="video-background">
+        <video
+          playsinline
+          autoplay
+          muted
+          poster="/resources/images/Screenshot_4.png"
+        >
+          <source
+            src="https://cdn.pixabay.com/video/2023/01/28/148316-793718148_large.mp4"
+            type="video/mp4"
+          />
+        </video>
+        <video playsinline muted poster="/resources/images/Screenshot_5.png">
+          <source src="https://cdn.pixabay.com/video/2024/07/04/219339_large.mp4" type="video/mp4" />
+        </video>
+        <video playsinline muted poster="/resources/images/Screenshot_6.png">
+          <source
+            src="https://cdn.pixabay.com/video/2020/04/13/35932-409042370_large.mp4"
+            type="video/mp4"
+          />
+        </video>
+      </div>
+
+      <header class="navbar">
+        <a href="#" class="logo">
+          <img src="resources/images/vectra-logomark.png" alt="Logo" />
+          <span>Logo</span>
+        </a>
+        <nav>
+          <ul>
+            <li><a href="#hero">Ana Sayfa</a></li>
+            <li><a href="#projects">Projelerimiz</a></li>
+            <li><a href="#section-services">Hizmetlerimiz</a></li>
+            <li><a href="#site-footer">İletişim</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <div class="hero-content">
+        <h1>Mühendisliğin Son Noktası</h1>
+        <p>20 yıllık hizmet ve güven...</p>
+
+        <a href="#projects" class="cta-button">Projelerimizi Görün</a>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="projects-container">
+        <div class="projects-header">
+          <h2>Projelerimiz</h2>
+          <p>
+            Hayata geçirdiğimiz projeler, sağlam temeller üzerinde yükselen
+            güvenli yaşam alanlarıdır.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card" data-aos="fade-up">
+            <img
+              src="resources/images/modern-4428919_1920.jpg"
+              alt="Birinci Proje"
+            />
+            <div class="card-content">
+              <h3>Modern</h3>
+              <p>
+                Modern mimari ve merkezi konumun birleştiği eşsiz bir proje.
+              </p>
+              <a href="#" class="card-link">Daha fazla</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-aos="fade-up" data-aos-delay="100">
+            <img
+              src="resources/images/apartment-building-1026484_1920.jpg"
+              alt="İkinci Proje"
+            />
+            <div class="card-content">
+              <h3>Garden</h3>
+              <p>Doğa ile iç içe, huzurlu ve konforlu bir yaşam alanı.</p>
+              <a href="#" class="card-link">Daha fazla</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-aos="fade-up" data-aos-delay="200">
+            <img
+              src="resources/images/villa-6482427_1920.jpg"
+              alt="Üçüncü Proje"
+            />
+            <div class="card-content">
+              <h3>Panorama</h3>
+              <p>Şehrin en güzel manzarasına sahip prestijli bir yaşam.</p>
+              <a href="#" class="card-link">Daha fazla</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="statistics">
+      <div id="projectFacts">
+        <div class="fullWidth eight columns">
+          <div class="projectFactsWrap">
+            <div
+              class="item"
+              data-number="12"
+              data-aos="flip-up"
+              data-aos-delay="0"
+            >
+              <i class="fa fa-briefcase"></i>
+              <p id="number1" class="number">0</p>
+              <span></span>
+              <p>Proje</p>
+            </div>
+            <div
+              class="item"
+              data-number="252"
+              data-aos="flip-up"
+              data-aos-delay="50"
+            >
+              <i class="fa fa-building"></i>
+              <p id="number3" class="number">0</p>
+              <span></span>
+              <p>Konut</p>
+            </div>
+            <div
+              class="item"
+              data-number="55"
+              data-aos="flip-up"
+              data-aos-delay="100"
+            >
+              <i class="fa fa-face-smile"></i>
+              <p id="number2" class="number">0</p>
+              <span></span>
+              <p>Mutlu Müşteri</p>
+            </div>
+            <div
+              class="item"
+              data-number="350"
+              data-aos="flip-up"
+              data-aos-delay="150"
+            >
+              <i class="fa fa-camera"></i>
+              <p id="number4" class="number">0</p>
+              <span></span>
+              <p>Deneme</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- START SECTION SERVICES -->
+	<section class="section-services" id="section-services" data-aos="fade-up">
+		<div class="container">
+			<div class="row justify-content-center text-center">
+				<div class="col-md-10 col-lg-8">
+					<div class="header-section">
+						<div id="slider" data-aos="fade-right">
+        <div class="span">Neler mi yapıyoruz?</div>
+        <div class="span" id="sliderValue"></div>
+      </div>
+						<p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur malesuada fermentum purus, eu volutpat nisi laoreet id. Phasellus fringilla accumsan metus, at tempor est hendrerit et.</p>
+					</div>
+				</div>
+			</div>
+			<div class="row">
+				<!-- Single Service -->
+				<div class="col-md-6 col-lg-4">
+					<div class="single-service">
+						<div class="content">
+							<span class="icon">
+								<i class="fa-solid fa-pencil-ruler"></i>
+							</span>
+							<h3 class="title">Konut İnşası</h3>
+							<p class="description">Mauris volutpat urna tristique finibus iaculis. Morbi facilisis, justo eu vulputate elementum, est augue tincidunt ante, sed efficitur leo ligula vel velit.</p>
+							<a href="#" class="learn-more">Learn More</a>
+						</div>
+						<span class="circle-before"></span>
+					</div>
+				</div>
+				<!-- / End Single Service -->
+				<!-- Single Service -->
+				<div class="col-md-6 col-lg-4">
+					<div class="single-service">
+						<div class="content">
+							<span class="icon">
+								<i class="fa-solid fa-building"></i>
+							</span>
+							<h3 class="title">Yapı Denetim</h3>
+							<p class="description">Mauris volutpat urna tristique finibus iaculis. Morbi facilisis, justo eu vulputate elementum, est augue tincidunt ante, sed efficitur leo ligula vel velit.</p>
+							<a href="#" class="learn-more">Learn More</a>
+						</div>
+						<span class="circle-before"></span>
+					</div>
+				</div>
+				<!-- / End Single Service -->
+				<!-- Single Service -->
+				<div class="col-md-6 col-lg-4">
+					<div class="single-service">
+						<div class="content">
+							<span class="icon">
+                <i class="fa-solid fa-helmet-safety"></i>
+							</span>
+							<h3 class="title">Proje Tasarımı</h3>
+							<p class="description">Mauris volutpat urna tristique finibus iaculis. Morbi facilisis, justo eu vulputate elementum, est augue tincidunt ante, sed efficitur leo ligula vel velit.</p>
+							<a href="#" class="learn-more">Learn More</a>
+						</div>
+						<span class="circle-before"></span>
+					</div>
+				</div>
+				<!-- / End Single Service -->
+			</div>
+		</div>
+	</section>
+	<!-- / END SECTION SERVICES -->
+
+    <section id="sliding-logos" class="sliding-logos">
+      <div class="logo-slider" data-v-4ef8651c="">
+        <div class="logos-slide" data-v-4ef8651c="">
+          <img
+            src="https://i.ibb.co/Vv5rkDK/api-partner-verzon.png"
+            data-v-4ef8651c=""
+          />
+          <img
+            src="https://i.ibb.co/TKT0F5L/api-partner-yelp.png"
+            data-v-4ef8651c=""
+          />
+          <img
+            src="https://i.ibb.co/HG6KR89/api-partner-adobe.png"
+            data-v-4ef8651c=""
+          />
+          <img
+            src="https://i.ibb.co/hMSJ1sg/api-partner-ring.png"
+            data-v-4ef8651c=""
+          />
+          <img
+            src="https://i.ibb.co/4RWQcMS/api-partner-nespresso.png"
+            data-v-4ef8651c=""
+          />
+        </div>
+      </div>
+    </section>
+
+    <footer id="site-footer">
+      <div class="footer-container">
+        <div class="footer-grid">
+          <div class="footer-column about-column">
+            <a href="#hero" class="footer-logo"
+              ><img src="resources/images/vectra-logomark.png"
+            /></a>
+            <p>
+              Sağlam temeller üzerinde yükselen, modern ve güvenilir yaşam
+              alanları inşa ediyoruz.
+            </p>
+          </div>
+
+          <div class="footer-column links-column">
+            <h4>Hızlı Erişim</h4>
+            <ul>
+              <li><a href="#hero">Ana Sayfa</a></li>
+              <li><a href="#projects">Projelerimiz</a></li>
+              <li><a href="#">Hakkımızda</a></li>
+              <li><a href="#">İletişim</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column social-column">
+            <h4>Bizi Takip Edin</h4>
+            <div class="social-icons">
+              <a href="#" aria-label="Whatsapp"
+                ><i class="fa-brands fa-whatsapp"></i
+              ></a>
+              <a href="#" aria-label="Instagram"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="x-twitter"
+                ><i class="fa-brands fa-x-twitter"></i
+              ></a>
+              <a href="#" aria-label="LinkedIn"
+                ><i class="fa-brands fa-linkedin"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 YourCompany. Tüm Hakları Saklıdır.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/rellax@1.12.1/rellax.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
